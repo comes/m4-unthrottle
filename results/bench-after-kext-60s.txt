@@ -1,0 +1,1 @@
+4 threads  60.0s  15735021 Mops/s

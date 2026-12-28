@@ -1,0 +1,15 @@
+powermetrics under 4-thread load with ClpcUnthrottle active (user-run, 2026-12-27 18:0x)
+Command: ./scripts/bench 4 12 & sleep 2; sudo powermetrics --samplers cpu_power -i 1000 -n 4
+
+4 samples, 1 s apart, all identical:
+  P-Cluster HW active frequency: 3936 MHz
+  P-Cluster HW active residency: 100.00% (3936 MHz: 100%)
+  P-Cluster idle residency:    0.00%
+  E-Cluster HW active residency: 0.00% (bench threads on P-cores)
+  CPU Power: 13565 / 13538 / 13566 / 13607 mW
+  bench result: 4 threads 12.0s 15675706 Mops/s
+
+Contrast — original throttled measurement (CLAUDE.md, 2026-12-26 11:20, ten `yes` processes):
+  sample 1: P-cores 100% busy, 3273 MHz, CPU 4899 mW
+  sample 2: ~1500 MHz, CPU 1747 mW
+  sample 3+: P-cores ~0% (parked), E-cores ~1907 MHz, CPU ~951 mW

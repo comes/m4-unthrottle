@@ -1,0 +1,4 @@
+== after kext, Sun Dec 27 17:22:02 CET 2026
+4 threads  15.0s  15718637 Mops/s
+1 threads  5.0s  4268324 Mops/s
+4 threads  15.0s  15720689 Mops/s

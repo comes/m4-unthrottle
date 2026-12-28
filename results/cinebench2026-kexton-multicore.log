@@ -1,0 +1,313 @@
+Application start      : 12/27/26 at 23:37:05
+Executable (T)         : 64 Bit
+Version / Build        : 2026.1.6 / 2026_benchmark_a99f272c48dd_3209361459
+Debugger               : not available
+Memory model           : release
+Startup path           : file:///Applications/Cinebench.app/Contents
+Application path       : file:///Applications/Cinebench.app
+Application executable : file:///Applications/Cinebench.app/Contents/MacOS/benchmark
+Resource path          : file:///Applications/Cinebench.app/Contents/resource
+Library path           : file:///Applications/Cinebench.app/Contents/library
+Module path(s)         : file:///Applications/Cinebench.app/Contents/corelibs; file:///Applications/Cinebench.app/Contents/plugins; file:///Users/bob/Library/Preferences/Maxon/Cinebench_C14D7F24/plugins
+Temporary path         : file:///var/folders/zn/4p8_41zd1l54zfnb5jgtspxr0000gn/T
+Prefs path             : file:///Users/bob/Library/Preferences/Maxon/Cinebench_C14D7F24
+Global Prefs path      : file:///Users/bob/Library/Preferences/Maxon
+OS version             : macOS: Version 27.3.1 (Build 26C91)
+OS languages           : {en-US}
+App languages          : {en-US}
+Startup language       : en-US
+Processor              : 10(10)x Apple M4 
+Binary Architecture    : arm
+Computer name          : bob’s MacBook Air
+Unique OS identifier   : KPW1KVPQXR [serialkey]
+Thread Count           : 10
+CPU Speed (MHz)        : 0.000
+Application Type       : Modular
+Command line arguments : "g_acceptDisclaimer=true" "g_cinebenchCpuXTest=true" "g_hideGpuWarningDialog=true" 
+
+Module path file:///Applications/Cinebench.app/Contents/plugins couldn't be found
+  crypt.module.xlib with module net.maxon.crypt
+  gui.module.xlib with module net.maxon.gui
+  image.module.xlib with module net.maxon.image
+  image_avfoundation.module.xlib with module net.maxon.image_avfoundation
+  image_ocio.module.xlib with module net.maxon.image_ocio
+  misc.module.xlib with module net.maxon.misc
+  asset.module.xlib with module net.maxon.asset
+  c4d_base.xlib with modules net.maxon.rlmlicensing net.maxon.c4d.c4d_base
+  c4d_viewport_nodegraph.module.xlib with module net.maxon.c4d_viewport_nodegraph
+  ca.module.xlib with module net.maxon.ca
+  command.module.xlib with module net.maxon.command
+  core_reflection.module.xlib with module net.maxon.core_reflection
+  corenodes.module.xlib with module net.maxon.corenodes
+  crashhandler.module.xlib with module net.maxon.crashhandler
+  drawport.module.xlib with module net.maxon.drawport
+  drawport_general.module.xlib with module net.maxon.drawport_general
+  drawport_metal.module.xlib with module net.maxon.drawport_metal
+  drawport_selector.module.xlib with module net.maxon.drawport_selector
+  embree.module.xlib with module net.maxon.embree
+  embree_classic.module.xlib with module net.maxon.embree_classic
+  gui_gluon.module.xlib with module net.maxon.gui_gluon
+  image_gpu.module.xlib with module net.maxon.image_gpu
+  image_ocio_gpu.module.xlib with module net.maxon.image_ocio_gpu
+  image_openexr.module.xlib with module net.maxon.image_openexr
+  learning.module.xlib with module net.maxon.learning
+  licensing.module.xlib with module net.maxon.licensing
+  math.module.xlib with module net.maxon.math
+  modeling_geom.module.xlib with module net.maxon.modeling_geom
+  modeling_geometry_abstraction.module.xlib with module net.maxon.modeling_geometry_abstraction
+  modeling_mesh.module.xlib with module net.maxon.modeling_mesh
+  network.module.xlib with module net.maxon.network
+  neutron.module.xlib with module net.maxon.neutron
+  nodes.module.xlib with module net.maxon.nodes
+  nodes_corenodes.module.xlib with module net.maxon.nodes_corenodes
+  opensubdiv.module.xlib with module net.maxon.opensubdiv
+  parallelprogram.module.xlib with module net.maxon.parallelprogram
+  pbd_simulations.module.xlib with module net.maxon.pbd_simulations
+  post.module.xlib with module net.maxon.post
+  presenter_base.module.xlib with module net.maxon.presenter_base
+  presenter_nodegraph.module.xlib with module net.maxon.presenter_nodegraph
+  presenter_nodes.module.xlib with module net.maxon.presenter_nodes
+  pythonvm.module.xlib with module net.maxon.pythonvm
+  render.module.xlib with module net.maxon.render
+  shadernodes.module.xlib with module net.maxon.shadernodes
+  svg.module.xlib with module net.maxon.svg
+  tool_scene_abstraction.module.xlib with module net.maxon.tool_scene_abstraction
+  tool_system.module.xlib with module net.maxon.tool_system
+  tools.module.xlib with module net.maxon.tools
+  c4d_assetbrowser.xlib with module net.maxon.c4d.c4d_assetbrowser
+  c4d_manager.xlib with module net.maxon.c4d.c4d_manager
+  c4d_nodeeditor.xlib with module net.maxon.c4d.c4d_nodeeditor
+  c4d_nodes.xlib with module net.maxon.c4d.c4d_nodes
+  c4d_objects.xlib with module net.maxon.c4d.c4d_objects
+  c4d_simulation.xlib with module net.maxon.c4d.c4d_simulation
+  c4d_viewport_render.xlib with module net.maxon.c4d.c4d_viewport_render
+  c4d_xtensions.xlib with module net.maxon.c4d.c4d_xtensions
+  cinebench.xlib with module net.maxon.c4d.cinebench
+  clothilde.xlib with module net.maxon.c4d.clothilde
+  hair.xlib with module net.maxon.c4d.hair
+  interop_misc.xlib with module net.maxon.c4d.interop_misc
+  mocca.xlib with module net.maxon.c4d.mocca
+  mograph.xlib with module net.maxon.c4d.mograph
+  redshift.xlib with module net.maxon.c4d.redshift
+  sculpt.xlib with module net.maxon.c4d.sculpt
+  shader.xlib with module net.maxon.c4d.shader
+  sky.xlib with module net.maxon.c4d.sky
+  sla.xlib with module net.maxon.c4d.sla
+  tool_system_hybrid.xlib with module net.maxon.c4d.tool_system_hybrid
+  uvviewport.xlib with module net.maxon.c4d.uvviewport
+  volumes.xlib with module net.maxon.c4d.volumes
+  xpressocore.xlib with module net.maxon.c4d.xpressocore
+  redshift4c4d.xlib with module com.redshift3d.redshift4c4d
+CINEBENCH started
+Drawport API initialized
+    Framework        : Metal
+    Vendor           : Apple
+    Device           : Apple M4
+    Framework version: 2.2
+    Driver version   : 2.2
+sysctl: No such file or directory
+CINEBENCH AUTORUN
+Please wait until all tests are done!
+
+max 3.942 frequencies {2.824,3.932,2.819,2.819,3.932,2.814,2.819,2.814,2.819,2.819}
+InitSceneSettings CPUX (16.000,16.000) 10 128
+REDSHIFT_RENDERER_MAPPED_TEXTURE_CACHE_MODE is 0
+Warm-up...
+BEFORERENDERING 0.000
+Running Multiple CPU Render Test...
+Minimum test duration: 600000.0 ms seconds.
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.500
+BEFORERENDERING 0.660
+BEFORERENDERING 0.830
+BEFORERENDERING 1.000
+BEFORERENDERING 1.160
+BEFORERENDERING 1.330
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.010
+BEFORERENDERING 0.020
+BEFORERENDERING 0.020
+BEFORERENDERING 0.030
+BEFORERENDERING 0.040
+BEFORERENDERING 0.050
+BEFORERENDERING 0.050
+BEFORERENDERING 0.060
+BEFORERENDERING 0.070
+BEFORERENDERING 0.070
+BEFORERENDERING 0.080
+BEFORERENDERING 0.090
+BEFORERENDERING 0.100
+BEFORERENDERING 0.100
+BEFORERENDERING 0.110
+BEFORERENDERING 0.120
+BEFORERENDERING 0.120
+BEFORERENDERING 0.130
+BEFORERENDERING 0.140
+BEFORERENDERING 0.150
+BEFORERENDERING 0.150
+BEFORERENDERING 0.160
+BEFORERENDERING 0.170
+BEFORERENDERING 0.170
+BEFORERENDERING 0.180
+BEFORERENDERING 0.190
+BEFORERENDERING 0.200
+BEFORERENDERING 0.200
+BEFORERENDERING 0.210
+BEFORERENDERING 0.220
+BEFORERENDERING 0.230
+BEFORERENDERING 0.230
+BEFORERENDERING 0.240
+BEFORERENDERING 0.250
+BEFORERENDERING 0.250
+BEFORERENDERING 0.260
+BEFORERENDERING 0.270
+BEFORERENDERING 0.280
+BEFORERENDERING 0.280
+BEFORERENDERING 0.290
+BEFORERENDERING 0.300
+BEFORERENDERING 0.300
+BEFORERENDERING 0.310
+BEFORERENDERING 0.320
+BEFORERENDERING 0.330
+BEFORERENDERING 0.330
+BEFORERENDERING 0.340
+BEFORERENDERING 0.350
+BEFORERENDERING 0.350
+BEFORERENDERING 0.360
+BEFORERENDERING 0.370
+BEFORERENDERING 0.380
+BEFORERENDERING 0.380
+BEFORERENDERING 0.390
+BEFORERENDERING 0.400
+BEFORERENDERING 0.410
+BEFORERENDERING 0.410
+BEFORERENDERING 0.420
+BEFORERENDERING 0.430
+BEFORERENDERING 0.430
+BEFORERENDERING 0.440
+BEFORERENDERING 0.450
+BEFORERENDERING 0.460
+BEFORERENDERING 0.460
+BEFORERENDERING 0.470
+BEFORERENDERING 0.480
+BEFORERENDERING 0.480
+BEFORERENDERING 0.490
+BEFORERENDERING 0.500
+BEFORERENDERING 0.510
+BEFORERENDERING 0.510
+BEFORERENDERING 0.520
+BEFORERENDERING 0.530
+BEFORERENDERING 0.530
+BEFORERENDERING 0.540
+BEFORERENDERING 0.550
+BEFORERENDERING 0.560
+BEFORERENDERING 0.560
+BEFORERENDERING 0.570
+BEFORERENDERING 0.580
+BEFORERENDERING 0.580
+BEFORERENDERING 0.590
+BEFORERENDERING 0.600
+BEFORERENDERING 0.610
+BEFORERENDERING 0.610
+BEFORERENDERING 0.620
+BEFORERENDERING 0.630
+BEFORERENDERING 0.640
+BEFORERENDERING 0.640
+BEFORERENDERING 0.650
+BEFORERENDERING 0.660
+BEFORERENDERING 0.660
+BEFORERENDERING 0.670
+BEFORERENDERING 0.680
+BEFORERENDERING 0.690
+BEFORERENDERING 0.690
+BEFORERENDERING 0.700
+BEFORERENDERING 0.710
+BEFORERENDERING 0.710
+BEFORERENDERING 0.720
+BEFORERENDERING 0.730
+BEFORERENDERING 0.740
+BEFORERENDERING 0.740
+BEFORERENDERING 0.750
+BEFORERENDERING 0.760
+BEFORERENDERING 0.760
+BEFORERENDERING 0.770
+BEFORERENDERING 0.780
+BEFORERENDERING 0.790
+BEFORERENDERING 0.790
+BEFORERENDERING 0.800
+BEFORERENDERING 0.810
+BEFORERENDERING 0.820
+BEFORERENDERING 0.820
+BEFORERENDERING 0.830
+BEFORERENDERING 0.840
+BEFORERENDERING 0.840
+BEFORERENDERING 0.850
+BEFORERENDERING 0.860
+BEFORERENDERING 0.870
+BEFORERENDERING 0.870
+BEFORERENDERING 0.880
+BEFORERENDERING 0.890
+BEFORERENDERING 0.890
+BEFORERENDERING 0.900
+BEFORERENDERING 0.910
+BEFORERENDERING 0.920
+BEFORERENDERING 0.920
+BEFORERENDERING 0.930
+BEFORERENDERING 0.940
+BEFORERENDERING 0.940
+BEFORERENDERING 0.950
+BEFORERENDERING 0.960
+BEFORERENDERING 0.970
+BEFORERENDERING 0.970
+BEFORERENDERING 0.000
+BEFORERENDERING 0.250
+BEFORERENDERING 0.500
+BEFORERENDERING 0.750
+BEFORERENDERING 0.900
+BEFORERENDERING 1.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+BEFORERENDERING 0.000
+DURINGRENDERING 0.000
+DURINGRENDERING 1.000
+DURINGRENDERING 1.000
+AFTERRENDERING 0.000
+AFTERRENDERING 1.000
+InitSceneSettings CPUX (1280.000,720.000) 10 128
+REDSHIFT_RENDERER_MAPPED_TEXTURE_CACHE_MODE is 1
+Rendering...
+DURINGRENDERING Preparation time 3707.9 ms
+RENDERPROGRESSTYPE::AFTERRENDERING 373992.6 ms
+renderTime 373992.6 ms
+InitSceneSettings CPUX (1280.000,720.000) 10 128
+REDSHIFT_RENDERER_MAPPED_TEXTURE_CACHE_MODE is 1
+Rendering...
+Values: {3208.619} -> Avg/Deviation: 3208.619/0.000
+DURINGRENDERING Preparation time 3945.6 ms
+RENDERPROGRESSTYPE::AFTERRENDERING 395992.0 ms
+renderTime 395992.0 ms
+Values: {3208.619,3030.365} -> Avg/Deviation: 3119.492/89.127
+CB 3119.49 (0.00)
+ 

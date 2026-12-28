@@ -1,0 +1,11 @@
+ppm-helper
+scripts/ppm-helper
+results/spoof-run.txt
+# patched kernelcache build artifacts (large, machine-specific)
+/Users/bob/m4-unthrottle-build/
+*.kc
+*.img4
+kernel.bin
+kernel.patched.bin
+/build/ClpcUnthrottle.kext/
+/build/ClpcStatus.app/

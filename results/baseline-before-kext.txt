@@ -1,0 +1,4 @@
+== baseline before kext, Sun Dec 27 17:01:09 CET 2026
+4 threads  15.0s  8542009 Mops/s
+== bench 1 thread
+1 threads  5.0s  2416680 Mops/s
